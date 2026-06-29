@@ -1,0 +1,4 @@
+1. data to load the file from github to local
+2. bigram 
+3. training generate (pre training)
+4. generated output or inference
